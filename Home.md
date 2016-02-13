@@ -12,3 +12,16 @@ The only cores that have been succesfully tested are snes9x_libretro and mgba_li
 **Platforms**
 
 Currently only Windows is supported.
+
+## Controls
+Keymapping is currently not supported. The default controls are:
+
+- A = X
+- B = Z
+- Y = A
+- X = S
+- SELECT = Space
+- START = Enter
+- L = Q
+- R = W
+- D-PAD = Arrow keys
