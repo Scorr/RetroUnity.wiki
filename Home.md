@@ -1,0 +1,14 @@
+## Setup
+Currently cores and ROMs are loaded on startup through hardcoded values. Libretro cores and ROMs are not included in the repository. In order to load the files you first need to place them in the StreamingAssets folder of the Unity project.
+To test a ROM you need to modify these hardcoded values in GameManager.cs:
+* 'CoreName', this constant decides what libretro core to load. Needs to include extension, for example 'snes9x_libretro.dll'.
+* 'RomName', this constant decides what ROM will be loaded. Needs to include extension, for example 'Chrono Trigger (USA).sfc'.
+
+## Compatibility
+**Libretro cores**
+
+The only cores that have been succesfully tested are snes9x_libretro and mgba_libretro.
+
+**Platforms**
+
+Currently only Windows is supported.
