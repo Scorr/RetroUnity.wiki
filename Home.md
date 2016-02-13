@@ -25,3 +25,5 @@ Keymapping is currently not supported. The default controls are:
 - L = Q
 - R = W
 - D-PAD = Arrow keys
+
+Xbox controllers (or other controllers using the same drivers) are also supported.
