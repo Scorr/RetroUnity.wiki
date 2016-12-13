@@ -7,7 +7,7 @@ To test a ROM you need to modify these hardcoded values in GameManager.cs:
 ## Compatibility
 **Libretro cores**
 
-The only cores that have been succesfully tested are snes9x_libretro and mgba_libretro. Other cores are currently not supported.
+The only cores that have been succesfully tested are snes9x2010_libretro and mgba_libretro. Other cores are currently not supported.
 
 **Platforms**
 
